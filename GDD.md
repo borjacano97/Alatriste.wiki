@@ -1,12 +1,40 @@
-# JUEGO GEOPOSICIONADO CAPITAN ALATRISTE
+# ¡Cuidado Capitán!
+## Documento de Diseño de Juego
+
+## Índice
+- [Índice](#índice)
+- [Introducción](#introducción)
+- [Objetivo](#objetivo)
+- [Temática](#temática)
+- [Narrativa](#narrativa)
+- [Mecánicas](#mecánicas)
+- [Dinámicas](#dinámicas)
+- [Modo de uso académico...?](#modo-de-uso-académico)
+
+## Introducción
+El objetivo de este proyecto es la exploración de lugares emblemáticos de la ciudad de Madrid, así como la inmersión en la novela clásica de El Capitán Alatriste.
+
+## Objetivo
+El público objetivo son personas jóvenes que hayan leído la novela del Capitán Alatriste.
 
 ## Temática
-Pérez-Reverte anuncia por Twitter que por algún motivo el final de los manuscritos originales de El capitán Alatriste ha cambiado, en él Malatesta tienda una emboscada al Capitán, acabando con él. Pide ayuda a la gente, que utilizando una aplicación de última tecnología (nuestra aplicación) accedan al mundo del libro y avisen al capitán.
+La temática se basa en la España del siglo XVII.
 
-Cuando el usuario “entre” en el mundo del libro explorará la zona buscando al capitán, preguntando a la gente que va encontrando si conocen al capitán.
-En algún momento darán con algún personaje afín al capitán, el cuál nos indicará otro conocido del capitán que podría conocer su paradero. Ésta cadena se repetirá una serie determinada de veces. Hasta que al final encontramos al capitán y le avisamos de la emboscada.
+## Narrativa
+Pérez-Reverte (autor de las novelas del Capitán Alatriste) anuncia por Twitter que por algún motivo el final de los manuscritos originales ha cambiado. En ellos Malatesta conseguía tender una emboscada al capitán. Pérez-Reverte pide ayuda a los lectores para que avisen al capitán, para ello se ha desarrollado una aplicación que permite visualizar el mundo literario a través del móvil.
 
-Hay dos modos de operación:
-* Mapa: Se trata de un mapa (tipo Google Maps) en el cual se nos indica el camino a lugares emblemáticos de la historia.
-* Lente: En puntos concretos del mapa (zonas emblemáticas) se activa éste modo. Éste modo consiste en un modo de realidad aumentada en el que podemos hablar con personajes virtuales.   
+El jugador se adentra en el mundo del libro, donde se encuentra con personajes del libro los cuales le guían para encontrar al capitán.
+
+
+## Mecánicas
+- Geoposicionamiento: el jugador debe moverse por una zona definida en el mundo real mientras la aplicación registra su posición.
+- <strike>Realidad Aumentada: En lugares específicos, el usuario puede entrar en el modo de Realidad Aumentada, en el cual puede ver e interactuar con personajes ficticios.</strike>
+- Conversación: El usuario puede hablar con personajes. Las conversaciones pueden abrir un árbol de respuestas las cuales pueden ser elegidas por el usuario como contestación.
+Bestiario(coleccionable): Un libro con entradas con la información de personajes, las entradas aparecen cuando alguien te habla del personaje.
+
+## Dinámicas
+Sacar información de personajes.
+Rellenar el bestiario
+
+## Modo de uso académico...?
 
